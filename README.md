@@ -9,6 +9,7 @@
 ---
 
 ## 📌 Executive Summary
+
 This repository houses the end-to-end experimental benchmarking and development framework for a multi-tier **Smart Grid Intrusion Detection System (IDS)**. The project systematically evaluates **54 machine learning and deep learning configurations** across 5 distinct smart-grid cybersecurity datasets to determine the optimal detection architecture for:
 1. **Line-Rate Binary Attack Detection** (Normal vs. Malicious Activity)
 2. **Fine-Grained Multiclass Attack Attribution** (Known Attack Families & Protocol Commands)

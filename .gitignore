@@ -157,3 +157,18 @@ simulation/results/milestone4_3/
 simulation/results/milestone4_4/
 simulation/results/milestone4_5/candidates/
 simulation/results/milestone4_5/plots/
+
+# ==============================================================================
+# Generated Proposals, Survey Papers, Presentations & Paper Figures
+# ==============================================================================
+*.docx
+*.pptx
+*.pdf
+KSCST_PROJECT_PROPOSAL.md
+SMART_GRID_IDS_SURVEY_AND_IMPLEMENTATION_PAPER.md
+PRESENTATION_SCRIPT.md
+/figures/
+/docs/figures/
+generate_survey_figures.py
+build_kscst_proposal.py
+build_survey_paper.py
